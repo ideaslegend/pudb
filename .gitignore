@@ -1,0 +1,27 @@
+﻿################################################################################
+# 此 .gitignore 文件已由 Microsoft(R) Visual Studio 自动创建。
+################################################################################
+
+
+/pu_db/x64
+/pu_db/pu_db.vcxproj.user
+/pu_db/pu_db.vcxproj.filters
+/pu_db/pu_db.vcxproj
+/.vs/pu_db/v17
+/.vs/pu_db/FileContentIndex
+/.vs/pu_db/CopilotIndices/17.14.878.3237
+/x64/pu_db/Debug/pu_db.pdb
+/x64/pu_db/Debug/pu_db.pyd
+/puc/pu_db_log.log
+/x64/pu_db/Release
+/puc/__pycache__
+/x64/pu_db/Debug/pu_db.exe
+/x64/pu_db/Debug/pu_db.exp
+/x64/pu_db/Debug/pu_db.lib
+/puc/db_connection_pool/__pycache__
+/puc/db_manager/db_connection_pool/__pycache__
+/puc/db_manager/__pycache__
+/puc/data_source/db_manager/db_connection_pool/__pycache__
+/puc/data_source/db_manager/__pycache__
+/puc/data_source/__pycache__
+/pu_db/pu_db_log.log
